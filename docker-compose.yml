@@ -1,0 +1,35 @@
+# Opsional: untuk deploy/uji di container. Pengembangan lokal biasa tidak butuh ini.
+services:
+  app:
+    build: .
+    ports: ["8000:80"]
+    env_file: .env
+    environment:
+      DB_HOST: db
+      RUN_MIGRATIONS: "1"
+    volumes:
+      - storage:/var/www/html/storage/app
+    depends_on: [db]
+
+  scheduler:
+    build: .
+    command: php artisan schedule:work
+    env_file: .env
+    environment:
+      DB_HOST: db
+    volumes:
+      - storage:/var/www/html/storage/app
+    depends_on: [db]
+
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: ${DB_DATABASE:-shuttlehub}
+      MYSQL_USER: ${DB_USERNAME:-shuttlehub}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-shuttlehub_pw}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-root_pw}
+    volumes: [dbdata:/var/lib/mysql]
+
+volumes:
+  dbdata:
+  storage:
