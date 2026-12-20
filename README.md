@@ -4,6 +4,48 @@ Aplikasi web pemesanan lapangan badminton full-stack (**Laravel 13 REST API + Vu
 
 ---
 
+## Cuplikan Tampilan
+
+### Halaman Login Pelanggan (Desktop)
+
+<p align="center">
+  <img src="docs/screenshots/login-desktop.jpg" alt="Halaman Login Pelanggan Shuttle Hub dengan Google OAuth" width="100%" />
+</p>
+
+> Tampilan masuk pelanggan dengan latar slideshow interaktif, autentikasi otomatis Google OAuth, serta pintasan menuju panel Admin.
+
+### Alur Booking Pelanggan (Mobile-First)
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/client-home-mobile.png" alt="Beranda Shuttle Hub - Cari Lapangan (Mobile)" width="250" />
+      <br />
+      <sub><strong>1. Beranda &amp; Fasilitas</strong><br />Informasi tarif, 6 fasilitas utama, dan akses cepat ke 15 lapangan.</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/client-schedule-mobile.png" alt="Pilih Lapangan dan Jadwal Main (Mobile)" width="250" />
+      <br />
+      <sub><strong>2. Pilih Lapangan &amp; Jam</strong><br />Pindah lapangan 1–15, info tarif harian, dan pilih 1–4 jam berurutan.</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/client-payment-mobile.png" alt="Pembayaran QRIS dan Countdown 15 Menit (Mobile)" width="250" />
+      <br />
+      <sub><strong>3. Pembayaran QRIS</strong><br />Hitung mundur 15 menit, QR siap unduh, dan unggah bukti bayar.</sub>
+    </td>
+  </tr>
+</table>
+
+### Dashboard Pengelola (Admin)
+
+<p align="center">
+  <img src="docs/screenshots/admin-bookings-desktop.png" alt="Dashboard Admin Shuttle Hub - Manajemen Booking" width="100%" />
+</p>
+
+> Panel pengelola untuk verifikasi pembayaran, validasi struk QR (termasuk *live camera scanner* di HP/tablet), kelola semua booking &amp; *walk-in*, master lapangan/tarif/libur, serta laporan pemasukan.
+
+---
+
 ## Fitur Utama
 
 ### Sisi Pelanggan (Client)
@@ -73,7 +115,7 @@ Aplikasi web pemesanan lapangan badminton full-stack (**Laravel 13 REST API + Vu
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/<username>/shuttle-hub.git
+git clone https://github.com/alridhozikri/shuttle-hub.git
 cd shuttle-hub
 ```
 
