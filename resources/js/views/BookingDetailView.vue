@@ -204,7 +204,7 @@ async function confirmCancel() {
                     <div class="flex flex-col items-center gap-3 rounded-2xl bg-canvas p-4">
                         <img
                             :src="auth.config.qris_image"
-                            alt="DANA payment QR Shuttle Hub"
+                            alt="QRIS Shuttle Hub"
                             class="max-h-80 rounded-2xl border border-forest/10"
                         />
                         <a

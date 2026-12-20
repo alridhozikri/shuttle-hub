@@ -11,7 +11,7 @@ return [
     'refund_percent' => (int) env('REFUND_PERCENT', 50),
     'refund_min_hours' => (int) env('REFUND_MIN_HOURS', 24),
     'qris_image' => env('PAYMENT_QR_IMAGE', '/images/qris-demo.svg'),
-    'merchant_name' => env('PAYMENT_MERCHANT_NAME', 'Shuttle Hub Demo'),
+    'merchant_name' => env('PAYMENT_MERCHANT_NAME', 'Shuttle Hub'),
     'admin_email' => env('ADMIN_EMAIL', 'admin@shuttlehub.com'),
     'admin_password' => env('ADMIN_PASSWORD', 'change-me'),
 ];
