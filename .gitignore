@@ -26,6 +26,7 @@
 /public/images/qris.jpg
 /public/images/qris.png
 /public/storage
+/skills-lock.json
 /storage/*.key
 /storage/pail
 /vendor
