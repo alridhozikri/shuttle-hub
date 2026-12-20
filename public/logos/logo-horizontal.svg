@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 426 100" role="img" aria-labelledby="c1-h-fullcolor-title c1-h-fullcolor-desc">
+  <title id="c1-h-fullcolor-title">Shuttle Hub Logo - Concept 1 (horizontal, full-color)</title>
+  <desc id="c1-h-fullcolor-desc">Shuttle Hub badminton arena logo featuring a geometric ascending shuttlecock mark</desc>
+
+  <g id="apex-shuttle-mark">
+    <!-- Dynamic ascending shuttlecock (34 deg flight angle) -->
+    <g transform="translate(-1.5, -1.0) rotate(34 50 50)">
+      <path d="M 36.01,59.17 L 21.63,29.02 Q 23.98,22.12 30.40,25.58 L 40.34,57.47 Z" fill="#123D2C"/>
+      <path d="M 41.75,57.06 L 32.01,19.92 Q 36.10,13.48 42.22,18.03 L 46.43,56.20 Z" fill="#123D2C"/>
+      <path d="M 47.79,56.08 L 44.99,15.07 Q 50.00,9.50 55.01,15.07 L 52.21,56.08 Z" fill="#123D2C"/>
+      <path d="M 53.57,56.20 L 57.78,18.03 Q 63.90,13.48 67.99,19.92 L 58.25,57.06 Z" fill="#123D2C"/>
+      <path d="M 59.66,57.47 L 69.60,25.58 Q 76.02,22.12 78.37,29.02 L 63.99,59.17 Z" fill="#123D2C"/>
+      <path d="M 38.0,67.6 L 62.0,67.6 L 63.4,61.6 L 36.6,61.6 Z" fill="#B7E36A"/>
+      <path d="M 39.2,70.8 L 60.8,70.8 L 60.8,73.6 C 60.8,80.4 56.0,85.2 50.0,85.2 C 44.0,85.2 39.2,80.4 39.2,73.6 Z" fill="#09271D"/>
+    </g>
+    <!-- Aerodynamic rally trajectory arc -->
+    <path d="M 15.5,79.8 C 34.5,95.2 68.5,93.0 87.2,68.8 C 69.5,86.0 38.5,87.8 18.8,76.0 Z" fill="#B7E36A"/>
+  </g>
+  <g id="wordmark" font-family="'Plus Jakarta Sans', 'Outfit', 'Ubuntu Sans', 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="114" y="62" font-size="33" font-weight="800" letter-spacing="2.4" textLength="174" lengthAdjust="spacing" fill="#09271D">SHUTTLE</text>
+    <text x="300" y="62" font-size="33" font-weight="500" letter-spacing="2.4" textLength="78" lengthAdjust="spacing" fill="#123D2C">HUB</text>
+    <rect x="300" y="70" width="78" height="4" rx="2" fill="#B7E36A"/>
+  </g>
+</svg>

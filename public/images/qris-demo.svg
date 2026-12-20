@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 540" role="img" aria-labelledby="demo-qr-title demo-qr-desc">
+  <title id="demo-qr-title">Shuttle Hub Demo Payment QR</title>
+  <desc id="demo-qr-desc">Placeholder non-transactional QR image for Shuttle Hub open-source demo mode</desc>
+
+  <defs>
+    <linearGradient id="sh-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#123D2C"/>
+      <stop offset="100%" stop-color="#09271D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Background -->
+  <rect width="420" height="540" rx="28" fill="url(#sh-bg)"/>
+  <rect x="14" y="14" width="392" height="512" rx="20" fill="none" stroke="#F3F4ED" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top Demo Badge -->
+  <rect x="108" y="34" width="204" height="28" rx="14" fill="#B7E36A"/>
+  <text x="210" y="52.5" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Outfit', system-ui, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.4" fill="#09271D">DEMO QR · CONTOH</text>
+
+  <!-- Venue Header -->
+  <text x="210" y="96" text-anchor="middle" font-family="'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif" font-size="26" font-weight="800" letter-spacing="2.2" fill="#F3F4ED">SHUTTLE <tspan font-weight="500" fill="#B7E36A">HUB</tspan></text>
+  <text x="210" y="119" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" fill="#F3F4ED" fill-opacity="0.78">Pembayaran QRIS / E-Wallet (Mode Demo)</text>
+
+  <!-- White QR Frame -->
+  <rect x="65" y="142" width="290" height="290" rx="22" fill="#FFFFFF"/>
+
+  <!-- Decorative Non-Transactional QR Matrix (21x21 module grid, 10px per cell, origin 105,182) -->
+  <g transform="translate(95, 172)" fill="#09271D">
+    <!-- Top-Left Finder -->
+    <rect x="0" y="0" width="70" height="70" rx="10" fill="none" stroke="#09271D" stroke-width="10"/>
+    <rect x="20" y="20" width="30" height="30" rx="5" fill="#123D2C"/>
+
+    <!-- Top-Right Finder -->
+    <rect x="160" y="0" width="70" height="70" rx="10" fill="none" stroke="#09271D" stroke-width="10"/>
+    <rect x="180" y="20" width="30" height="30" rx="5" fill="#123D2C"/>
+
+    <!-- Bottom-Left Finder -->
+    <rect x="0" y="160" width="70" height="70" rx="10" fill="none" stroke="#09271D" stroke-width="10"/>
+    <rect x="20" y="180" width="30" height="30" rx="5" fill="#123D2C"/>
+
+    <!-- Timing & Aesthetic Placeholder Modules (explicitly non-scannable demo pattern) -->
+    <rect x="90" y="5" width="12" height="12" rx="3"/>
+    <rect x="112" y="5" width="22" height="12" rx="3"/>
+    <rect x="90" y="27" width="24" height="12" rx="3"/>
+    <rect x="124" y="27" width="14" height="12" rx="3"/>
+    <rect x="90" y="49" width="12" height="22" rx="3"/>
+    <rect x="114" y="49" width="26" height="12" rx="3"/>
+
+    <rect x="5" y="90" width="12" height="24" rx="3"/>
+    <rect x="27" y="90" width="24" height="12" rx="3"/>
+    <rect x="61" y="90" width="12" height="12" rx="3"/>
+    <rect x="27" y="114" width="12" height="24" rx="3"/>
+    <rect x="50" y="114" width="22" height="12" rx="3"/>
+    <rect x="5" y="128" width="12" height="12" rx="3"/>
+
+    <rect x="160" y="90" width="24" height="12" rx="3"/>
+    <rect x="196" y="90" width="28" height="12" rx="3"/>
+    <rect x="172" y="114" width="12" height="24" rx="3"/>
+    <rect x="196" y="114" width="12" height="12" rx="3"/>
+    <rect x="216" y="114" width="12" height="26" rx="3"/>
+
+    <rect x="90" y="160" width="22" height="12" rx="3"/>
+    <rect x="124" y="160" width="12" height="24" rx="3"/>
+    <rect x="148" y="160" width="26" height="12" rx="3"/>
+    <rect x="186" y="160" width="12" height="12" rx="3"/>
+    <rect x="210" y="160" width="18" height="12" rx="3"/>
+
+    <rect x="90" y="184" width="12" height="24" rx="3"/>
+    <rect x="114" y="196" width="24" height="12" rx="3"/>
+    <rect x="150" y="184" width="12" height="24" rx="3"/>
+    <rect x="174" y="184" width="28" height="28" rx="6" fill="none" stroke="#123D2C" stroke-width="6"/>
+    <rect x="184" y="194" width="8" height="8" rx="2" fill="#123D2C"/>
+    <rect x="214" y="184" width="14" height="26" rx="3"/>
+
+    <rect x="90" y="218" width="36" height="12" rx="3"/>
+    <rect x="138" y="218" width="24" height="12" rx="3"/>
+    <rect x="174" y="218" width="14" height="12" rx="3"/>
+    <rect x="200" y="218" width="28" height="12" rx="3"/>
+
+    <!-- Center Shuttle Hub Mini Emblem -->
+    <rect x="86" y="86" width="58" height="58" rx="14" fill="#F3F4ED" stroke="#123D2C" stroke-width="2.5"/>
+    <g transform="translate(91, 91) scale(0.48)">
+      <g transform="translate(-1.5, -1.0) rotate(34 50 50)">
+        <path d="M 36.01,59.17 L 21.63,29.02 Q 23.98,22.12 30.40,25.58 L 40.34,57.47 Z" fill="#123D2C"/>
+        <path d="M 41.75,57.06 L 32.01,19.92 Q 36.10,13.48 42.22,18.03 L 46.43,56.20 Z" fill="#123D2C"/>
+        <path d="M 47.79,56.08 L 44.99,15.07 Q 50.00,9.50 55.01,15.07 L 52.21,56.08 Z" fill="#123D2C"/>
+        <path d="M 53.57,56.20 L 57.78,18.03 Q 63.90,13.48 67.99,19.92 L 58.25,57.06 Z" fill="#123D2C"/>
+        <path d="M 59.66,57.47 L 69.60,25.58 Q 76.02,22.12 78.37,29.02 L 63.99,59.17 Z" fill="#123D2C"/>
+        <path d="M 38.0,67.6 L 62.0,67.6 L 63.4,61.6 L 36.6,61.6 Z" fill="#B7E36A"/>
+        <path d="M 39.2,70.8 L 60.8,70.8 L 60.8,73.6 C 60.8,80.4 56.0,85.2 50.0,85.2 C 44.0,85.2 39.2,80.4 39.2,73.6 Z" fill="#09271D"/>
+      </g>
+      <path d="M 15.5,79.8 C 34.5,95.2 68.5,93.0 87.2,68.8 C 69.5,86.0 38.5,87.8 18.8,76.0 Z" fill="#B7E36A"/>
+    </g>
+  </g>
+
+  <!-- Footer Note -->
+  <text x="210" y="465" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="13" font-weight="700" fill="#B7E36A">Bukan QR Transaksi Asli</text>
+  <text x="210" y="487" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" fill="#F3F4ED" fill-opacity="0.76">Ganti dengan gambar QR Anda melalui</text>
+  <text x="210" y="505" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#F3F4ED" fill-opacity="0.9">PAYMENT_QR_IMAGE di file .env</text>
+</svg>
